@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RODERICK 罗德里克智能装备 | UV-CIPP 紫外线光固化非开挖修复解决方案提供商</title>
+  <meta name="description" content="常州罗德里克智能装备有限公司（RODERICK）专注于UV-CIPP紫外线光固化非开挖修复设备研发与整车集成，提供UV-1500光固化主机、UV固化系统及特种工程车涂装解决方案。" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 顶部导航栏 -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <svg class="brand-logo" viewBox="0 0 100 100" aria-hidden="true">
+          <circle cx="50" cy="50" r="34" fill="none" stroke="currentColor" stroke-width="8" stroke-dasharray="58 14" stroke-dashoffset="10" />
+          <rect x="46" y="6" width="8" height="16" rx="2" fill="currentColor" />
+          <rect x="46" y="6" width="8" height="16" rx="2" fill="currentColor" transform="rotate(120 50 50)" />
+          <rect x="46" y="6" width="8" height="16" rx="2" fill="currentColor" transform="rotate(240 50 50)" />
+        </svg>
+        <div class="brand-text">
+          <span class="brand-en">RODERICK</span>
+          <span class="brand-cn">罗德里克智能装备</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#host" data-i18n="nav_host">UV-1500 主机</a>
+        <a href="#uv-system" data-i18n="nav_uv">UV 固化系统</a>
+        <a href="#vehicle" data-i18n="nav_vehicle">整车涂装</a>
+        <a href="#cases" data-i18n="nav_cases">施工实景</a>
+        <a href="#news" data-i18n="nav_news">行业新闻</a>
+        <a href="#contact" data-i18n="nav_contact">联系我们</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="btn btn-outline btn-sm" id="langToggle" aria-label="切换语言">EN</button>
+        <a href="tel:13912312870" class="btn btn-primary btn-sm">
+          <span>☎</span> 139-1231-2870
+        </a>
+        <button class="menu-toggle" id="menuToggle" aria-label="展开菜单">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero 首屏 -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="assets/vehicle/render-1.png" alt="RODERICK 工程车整车渲染" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="container hero-content">
+      <div class="hero-badge" data-i18n="hero_badge">
+        <span class="badge-dot"></span>
+        UV-CIPP 非开挖修复装备专家
+      </div>
+      <h1 class="hero-title" data-i18n="hero_title">
+        重塑地下管网未来<br />
+        <span class="text-yellow">RODERICK</span> 光固化智能装备
+      </h1>
+      <p class="hero-subtitle" data-i18n="hero_sub">
+        常州罗德里克智能装备有限公司，集研发、制造、整车集成于一体，打造高可靠性 UV-1500 紫外线光固化主机与特种工程修复车，为城市地下管网提供高效、环保的非开挖修复解决方案。
+      </p>
+      <div class="hero-cta">
+        <a href="#host" class="btn btn-primary btn-lg" data-i18n="hero_cta1">探索 UV-1500 主机</a>
+        <a href="#uv-system" class="btn btn-outline btn-lg" data-i18n="hero_cta2">查看 UV 固化系统</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat1_num">UV-1500</div>
+          <div class="stat-label" data-i18n="stat1_lbl">自主工业设计光固化主机</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat2_num">UV 系统</div>
+          <div class="stat-label" data-i18n="stat2_lbl">高能效紫外线灯架与控制</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat3_num">整车集成</div>
+          <div class="stat-label" data-i18n="stat3_lbl">工程黄高辨识度工业涂装</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-num" data-i18n="stat4_num">全天候</div>
+          <div class="stat-label" data-i18n="stat4_lbl">市政管网实战案例验证</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. UV-1500 光固化主机 -->
+  <section class="section section-dark" id="host">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">CORE EQUIPMENT · 核心主机</span>
+        <h2 class="section-title" data-i18n="host_title">UV-1500 紫外线光固化主机</h2>
+        <p class="section-desc" data-i18n="host_desc">
+          专为严苛地下管网工况打造，融合高强度工业美学与模块化智能控制，实现稳定高效的 UV-CIPP 固化作业。
+        </p>
+      </div>
+
+      <div class="host-showcase">
+        <div class="host-main-view" onclick="openLightbox('assets/host/r3-1.png', 'UV-1500 紫外线光固化主机')">
+          <img id="hostMainImg" src="assets/host/r3-1.png" alt="UV-1500 光固化主机外观" />
+          <div class="view-hint" data-i18n="zoom_hint">点击查看大图</div>
+        </div>
+        <div class="host-sidebar">
+          <div class="host-specs-card">
+            <h3 data-i18n="host_hl_title">UV-1500 主机工业设计亮点</h3>
+            <ul class="spec-list">
+              <li data-i18n="host_hl1"><strong>工程级防护涂装：</strong>高强度工业涂装与警示标识设计，具备优异的耐候性与现场辨识度。</li>
+              <li data-i18n="host_hl2"><strong>模块化紧凑布局：</strong>合理规划电缆卷盘、控制终端与散热风道，适配多种特种工程车厢体。</li>
+              <li data-i18n="host_hl3"><strong>智能精准控制：</strong>集成实时监控与参数调节系统，保障紫外线固化过程均匀、可控。</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. UV 固化系统 -->
+  <section class="section section-darker" id="uv-system">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">UV CURING SYSTEM · 紫外线固化系统</span>
+        <h2 class="section-title" data-i18n="uv_title">UV 固化系统与核心组件</h2>
+        <p class="section-desc" data-i18n="uv_desc">
+          高穿透力紫外线灯架、精准测温与实时影像监控系统协同工作，确保管网内衬材料快速、均匀固化。
+        </p>
+      </div>
+
+      <div class="uv-photos-row">
+        <div class="media-card" onclick="openLightbox('assets/uv-system/uv-1.jpg', 'UV 固化系统实景 01')">
+          <img src="assets/uv-system/uv-1.jpg" alt="UV 固化系统 1" loading="lazy" />
+        </div>
+        <div class="media-card" onclick="openLightbox('assets/uv-system/uv-2.jpg', 'UV 固化系统实景 02')">
+          <img src="assets/uv-system/uv-2.jpg" alt="UV 固化系统 2" loading="lazy" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. 整车实景展示 -->
+  <section class="section section-dark" id="vehicle">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">VEHICLE FLEET · 整车实景</span>
+        <h2 class="section-title" data-i18n="veh_title">特种工程车实景展示</h2>
+        <p class="section-desc" data-i18n="veh_desc">高辨识度工程黄实车涂装，每一台交付车辆都是移动的 RODERICK 品牌名片。</p>
+      </div>
+
+      <div class="media-grid media-grid-2">
+        <div class="media-card" onclick="openLightbox('assets/vehicle/real-new-1.jpg', '特种工程车实景 01')"><img src="assets/vehicle/real-new-1.jpg" alt="特种工程车实景 1" loading="lazy" /></div>
+        <div class="media-card" onclick="openLightbox('assets/vehicle/real-new-2.jpg', '特种工程车实景 02')"><img src="assets/vehicle/real-new-2.jpg" alt="特种工程车实景 2" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. 案例实景与视频 -->
+  <section class="section section-darker" id="cases">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">FIELD CASES · 案例实景</span>
+        <h2 class="section-title" data-i18n="cases_title">施工现场实景与影像记录</h2>
+        <p class="section-desc" data-i18n="cases_desc">深入市政管网一线，以稳定高效的 UV-CIPP 光固化设备护航城市地下生命线。</p>
+      </div>
+
+      <h3 class="sub-block-title" data-i18n="cases_vid_title">现场施工与设备视频</h3>
+      <div class="video-grid video-grid-3">
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/cases/video-1.mp4" type="video/mp4" />
+            您的浏览器不支持视频播放。
+          </video>
+          <div class="video-caption" data-i18n="vid1_cap">施工现场实景记录 01</div>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/cases/video-2.mp4" type="video/mp4" />
+            您的浏览器不支持视频播放。
+          </video>
+          <div class="video-caption" data-i18n="vid2_cap">施工现场实景记录 02</div>
+        </div>
+        <div class="video-card">
+          <video controls preload="metadata" playsinline>
+            <source src="assets/uv-system/uv-demo.mp4" type="video/mp4" />
+            您的浏览器不支持视频播放。
+          </video>
+          <div class="video-caption" data-i18n="uv_vid_cap">UV 固化系统作业演示</div>
+        </div>
+      </div>
+
+      <h3 class="sub-block-title" data-i18n="cases_img_title">现场施工图集</h3>
+      <div class="cases-gallery" id="casesGallery">
+        <div class="case-item" onclick="openLightbox('assets/cases/case-1.jpg', '工程案例实景 01')"><img src="assets/cases/case-1.jpg" alt="工程案例 1" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-2.jpg', '工程案例实景 02')"><img src="assets/cases/case-2.jpg" alt="工程案例 2" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-3.jpg', '工程案例实景 03')"><img src="assets/cases/case-3.jpg" alt="工程案例 3" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-4.jpg', '工程案例实景 04')"><img src="assets/cases/case-4.jpg" alt="工程案例 4" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-5.jpg', '工程案例实景 05')"><img src="assets/cases/case-5.jpg" alt="工程案例 5" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-6.jpg', '工程案例实景 06')"><img src="assets/cases/case-6.jpg" alt="工程案例 6" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-7.jpg', '工程案例实景 07')"><img src="assets/cases/case-7.jpg" alt="工程案例 7" loading="lazy" /></div>
+        <div class="case-item" onclick="openLightbox('assets/cases/case-8.jpg', '工程案例实景 08')"><img src="assets/cases/case-8.jpg" alt="工程案例 8" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. 行业新闻 -->
+  <section class="section section-dark" id="news">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">INDUSTRY NEWS · 行业资讯</span>
+        <h2 class="section-title" data-i18n="news_title">非开挖行业动态与前沿资讯</h2>
+        <p class="section-desc" data-i18n="news_desc">聚焦城市地下管网更新政策、UV-CIPP 光固化技术创新与智慧运维趋势。</p>
+      </div>
+
+      <div class="news-grid">
+        <article class="news-card" onclick="openNewsModal(0)">
+          <div class="news-meta">
+            <span class="news-tag" data-i18n="n1_tag">政策趋势</span>
+            <span class="news-date">2026-12</span>
+          </div>
+          <h3 data-i18n="n1_title">城市地下管网更新改造加速，UV-CIPP 非开挖修复迎万亿级市场</h3>
+          <p data-i18n="n1_desc">随着国家“城市生命线”安全工程与雨污分流改造持续推进，不封路、少开挖、绿色环保的紫外线光固化（UV-CIPP）原位固化技术在市政排水管网升级中渗透率大幅提升。</p>
+          <span class="news-more" data-i18n="news_more">查看详情 →</span>
+        </article>
+
+        <article class="news-card" onclick="openNewsModal(1)">
+          <div class="news-meta">
+            <span class="news-tag" data-i18n="n2_tag">装备升级</span>
+            <span class="news-date">2026-11</span>
+          </div>
+          <h3 data-i18n="n2_title">大功率紫外线光固化主机与特种工程车加速国产化与智能化</h3>
+          <p data-i18n="n2_desc">国内装备制造企业在高效 UV 灯架、智能控温及整车集成领域取得显著突破，在保障固化质量与环保指标的同时，有效降低了市政管网修复的综合施工成本。</p>
+          <span class="news-more" data-i18n="news_more">查看详情 →</span>
+        </article>
+
+        <article class="news-card" onclick="openNewsModal(2)">
+          <div class="news-meta">
+            <span class="news-tag" data-i18n="n3_tag">智慧运维</span>
+            <span class="news-date">2026-10</span>
+          </div>
+          <h3 data-i18n="n3_title">UV-CIPP 与 CCTV 检测协同，推动管网全生命周期健康管理</h3>
+          <p data-i18n="n3_desc">越来越多非开挖工程将 UV-CIPP 修复与 CCTV 管道检测、声呐探测及智能传感相结合，实现施工前后精准病害识别与全流程质量追溯。</p>
+          <span class="news-more" data-i18n="news_more">查看详情 →</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. 官方抖音 / TikTok & 联系我们 -->
+  <section class="section section-darker" id="contact">
+    <div class="container">
+      <div class="contact-box">
+        <div class="contact-info">
+          <span class="section-tag">CONTACT US · 联系我们</span>
+          <h2 class="section-title" data-i18n="contact_title">开启高效非开挖修复合作</h2>
+          <p class="section-desc" data-i18n="contact_desc">无论您需要 UV-1500 光固化主机采购、整车定制涂装，还是 UV-CIPP 施工技术支持，欢迎随时与我们联系。</p>
+
+          <div class="contact-list">
+            <div class="contact-item">
+              <span class="c-label" data-i18n="c_phone">联系电话</span>
+              <a href="tel:13912312870" class="c-value highlight">139-1231-2870</a>
+            </div>
+            <div class="contact-item">
+              <span class="c-label" data-i18n="c_email">电子邮箱</span>
+              <a href="mailto:13134967@sina.com" class="c-value">13134967@sina.com</a>
+            </div>
+            <div class="contact-item">
+              <span class="c-label" data-i18n="c_comp">公司名称</span>
+              <span class="c-value" data-i18n="c_comp_val">常州罗德里克智能装备有限公司</span>
+            </div>
+            <div class="contact-item">
+              <span class="c-label" data-i18n="c_addr">注册地址</span>
+              <span class="c-value" data-i18n="c_addr_val">江苏省武进经发区稻香路68号二号办公楼(1-05室)</span>
+            </div>
+          </div>
+
+          <div class="douyin-mini-card">
+            <img src="assets/brand/douyin-qr.jpg" alt="官方抖音二维码" class="douyin-mini-qr" onclick="openLightbox('assets/brand/douyin-qr.jpg', '官方抖音 / TikTok')" />
+            <div>
+              <div class="douyin-badge" data-i18n="dy_badge">抖音官方认证</div>
+              <div class="douyin-mini-title">@UVCIPP非开挖修复设备-常州罗德里克</div>
+              <div class="douyin-id"><span data-i18n="dy_id_lbl">抖音号：</span><span>88159546206</span></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="inquiryForm">
+          <h3 data-i18n="form_title">快速咨询通道</h3>
+          <div class="form-group">
+            <label for="name" data-i18n="form_name">您的称呼 / 公司</label>
+            <input type="text" id="name" placeholder="例如：张先生 / XX市政工程公司" required />
+          </div>
+          <div class="form-group">
+            <label for="phone" data-i18n="form_phone">联系电话</label>
+            <input type="tel" id="phone" placeholder="请输入您的手机号码" required />
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="form_msg">咨询需求</label>
+            <textarea id="message" rows="4" placeholder="请简述您的需求（如：UV-1500光固化主机、整车定制、施工合作等）" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" data-i18n="form_btn">发送邮件咨询</button>
+          <p class="form-note" id="formNote"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- 页脚 -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>RODERICK 罗德里克智能装备</strong> · 常州罗德里克智能装备有限公司
+      </div>
+      <div class="footer-right">
+        © 2026 常州罗德里克智能装备有限公司 版权所有 | 电话：13912312870
+      </div>
+    </div>
+  </footer>
+
+  <!-- 新闻详情弹窗 -->
+  <div class="modal-backdrop" id="newsModal" onclick="closeNewsModal()">
+    <div class="modal-card" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeNewsModal()" aria-label="关闭">&times;</button>
+      <div class="news-meta" style="margin-bottom: 12px;">
+        <span class="news-tag" id="modalTag"></span>
+        <span class="news-date" id="modalDate"></span>
+      </div>
+      <h2 id="modalTitle" style="margin-bottom: 16px; font-size: 22px; line-height: 1.4;"></h2>
+      <div id="modalBody" style="color: var(--text-muted); font-size: 15px; line-height: 1.8; display: flex; flex-direction: column; gap: 12px;"></div>
+    </div>
+  </div>
+
+  <!-- 图片灯箱（支持左右切换） -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" aria-label="关闭">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" onclick="event.stopPropagation(); navigateLightbox(-1)" aria-label="上一张">&#10094;</button>
+    <img id="lightboxImg" src="" alt="大图预览" onclick="event.stopPropagation()" />
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" onclick="event.stopPropagation(); navigateLightbox(1)" aria-label="下一张">&#10095;</button>
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
